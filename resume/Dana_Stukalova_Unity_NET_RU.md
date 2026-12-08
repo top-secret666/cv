@@ -1,6 +1,6 @@
 # Стукалова Дана Андреевна
 
-**Junior Unity Developer**
+**Junior Unity / C# .NET-разработчик**
 Ищу стажировку или позицию Junior · Витебск, Беларусь · Готова работать в Минске
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 Резюме: [RU](https://top-secret666.github.io/cv/ru.html) / [EN](https://top-secret666.github.io/cv/)
@@ -9,15 +9,15 @@
 
 ## О себе
 
-Студентка Витебского государственного технологического университета, специальность «Информационные технологии», направление — разработка игр на Unity. Создаю игровые системы на C# в Unity 6 (URP): четыре портфолио-проекта — прогулки от первого лица, атмосферное освещение, параллакс и собственные renderer features; всё опубликовано на GitHub с документацией. Также выпустила игру на Java с публичным релизом под Windows. Ищу стажировку или Junior Unity-позицию в Минске, чтобы расти как gameplay-программист в команде.
+Студентка Витебского государственного технологического университета, специальность «Информационные технологии», основной фокус — разработка на C# в Unity и .NET. Создаю игровые системы на C# в Unity 6 (URP): четыре портфолио-проекта — прогулки от первого лица, атмосферное освещение, параллакс и собственные renderer features; всё опубликовано на GitHub с документацией. На учебной практике разработала интернет-магазин товаров для художников на ASP.NET Core MVC с базой данных MS SQL Server. Также выпустила игру на Java с публичным релизом под Windows. Ищу стажировку или позицию Junior Unity / C# .NET-разработчика в Минске, чтобы расти как разработчик в команде.
 
 ## Навыки
 
-- **Разработка игр:** Unity 6, URP, C#, Prefabs и prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, постобработка, инструменты редактора, базовая физика и UI
-- **Языки:** C# (основной фокус), Java 17+, SQL (PostgreSQL)
+- **Разработка игр (Unity):** Unity 6, URP, C#, Prefabs и prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, постобработка, инструменты редактора, базовая физика и UI
+- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST API (личные проекты)
 - **Основы:** ООП (инкапсуляция, наследование, полиморфизм), основы SOLID, привычки чистой архитектуры
 - **Инструменты:** Git, GitHub, Unity Editor, Rider / Visual Studio, Docker (базово)
-- **Также работала с:** C++ (SFML), Python (TensorFlow / Keras), REST API / Spring Boot (личные проекты), базово TypeScript / JavaScript
+- **Также работала с:** Java 17+, C++ (SFML), Python (TensorFlow / Keras), Spring Boot (личные проекты), базово TypeScript / JavaScript
 
 ## Разработка игр (Unity 6, URP, C#)
 
@@ -41,14 +41,19 @@
 - Ночная поездка верхом от первого лица: туман, придорожные сосны и замок впереди.
 - Многослойный параллакс, перспективная дорога с поворотами, аллюры (шаг, кентер, галоп) с движением камеры, постобработка URP; сцена адаптируется под любое соотношение сторон.
 
+## Веб-разработка (.NET)
+
+### MALYAKA: Art Supplies Web Shop
+[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
+- Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя.
+- Архитектура MVC и собственная база данных: товары, категории, заказы, позиции заказа и товары в корзине.
+
 ## Другие проекты
 
-- **[The Witcher: Chapter 1](https://github.com/top-secret666/the-witcher)** (Java 17, Swing). Хоррор-визуальная новелла в пиксель-арте на собственном небольшом движке с архитектурой MVP (View → Presenter → Director → Domain). Выпущена сборка под Windows со встроенной средой Java ([v1.1.0](https://github.com/top-secret666/the-witcher/releases)).
-- **[Aroma — платформа доставки еды](https://github.com/top-secret666/food)** (Java 17, Spring Boot 3, Kafka, Keycloak, PostgreSQL, React). Full-stack микросервисное приложение доставки еды с JWT / Google / Keycloak и [живым демо](https://aromafood.vercel.app).
-- **[Tournament Arena](https://github.com/top-secret666/Game_tournament_management)** (Java 17, Spring Boot, JWT, MySQL, Next.js 15). Учебный проект: управление турнирами по League of Legends, REST API и интерфейс на React.
+- **[The Witcher: Chapter 1](https://github.com/top-secret666/the-witcher)** (Java 17, Swing). Хоррор-визуальная новелла в пиксель-арте на собственном небольшом движке с архитектурой MVP (View → Presenter → Director → Domain). Сборка под Windows со встроенной средой Java ([v1.1.0](https://github.com/top-secret666/the-witcher/releases)).
 - **[Анализ геномных данных](https://github.com/top-secret666/Analiz)** (Python, TensorFlow / Keras). **Победитель научно-технической конференции.** В соавторстве разработала 1D-CNN, которая классифицирует патогенные мутации гена RB1 по данным ClinVar.
 - **[Fireboy & Watergirl Multiplayer](https://github.com/top-secret666/fireboy-watergirl-multiplayer)** (C++17, SFML, TCP). Курсовая работа: кооперативный платформер с авторитетным сервером и собственным сетевым протоколом.
-- **[PromptLock Defender](https://github.com/top-secret666/promptlock-defender)** (Python). Конференционный проект: антивирус против программ-вымогателей на основе ИИ, семь модулей обнаружения.
+- **[PromptLock Defender](https://github.com/top-secret666/promptlock-defender)** (Python). Конференционный проект: антивирус против программ-вымогателей на основе ИИ, семь модулей обнаружения (сигнатуры, AST-анализ, энтропия, ML-классификатор, мониторинг процессов).
 
 ## Образование
 
@@ -62,4 +67,4 @@
 
 ## Готовность к работе
 
-Неоплачиваемая стажировка: да · Полная занятость: да · Офис или гибрид · Готова работать в Минске
+Полная занятость: да · Офис или гибрид · Готова работать в Минске

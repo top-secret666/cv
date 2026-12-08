@@ -1,6 +1,6 @@
 # Dana Stukalova
 
-**Software Developer — Unity · C#/.NET · Java**
+**Junior Java Backend Developer**
 Open to internships and junior roles · Vitebsk, Belarus · Ready to work in Minsk
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 CV: [EN](https://top-secret666.github.io/cv/) / [RU](https://top-secret666.github.io/cv/ru.html)
@@ -9,50 +9,20 @@ Open to internships and junior roles · Vitebsk, Belarus · Ready to work in Min
 
 ## Summary
 
-Software engineering student at Vitebsk State Technological University. I build gameplay systems in C# on Unity 6 (URP): four portfolio projects covering first-person exploration, atmospheric lighting, parallax and custom renderer features — all published on GitHub with documentation. During study practice I built an art supplies web shop on ASP.NET Core MVC with an MS SQL Server database. I also build REST services with Spring Boot 3: microservices, JWT / OAuth2 security with Keycloak and Kafka messaging, and I have shipped a full-stack food delivery platform with a live demo and a Java pixel-art game with a public Windows release. Looking for an internship or junior role in Minsk where I can grow as a software developer on a team.
+Software engineering student at Vitebsk State Technological University focused on Java backend development. I build REST services with Spring Boot 3: microservices, JWT / OAuth2 security with Keycloak, Kafka messaging, PostgreSQL with Liquibase migrations, and Docker Compose environments. I have shipped a full-stack food delivery platform with a live demo, and I also build games: four Unity 6 (URP) projects in C# and a Java game with a public Windows release. Looking for an internship or junior Java backend role in Minsk where I can grow on real tasks within a team.
 
 ## Skills
 
-- **Game Dev (Unity):** Unity 6, URP, C#, Prefabs and prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, post-processing, editor tooling, basic physics and UI
-- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server
-- **Java Backend:** Java 17+, Spring Boot 3, Spring Web, Spring Security (OAuth2 Resource Server, JWT), Spring Data JPA, Bean Validation, Spring Kafka, Resilience4j, MapStruct, Lombok
+- **Backend:** Java 17+, Spring Boot 3, Spring Web, Spring Security (OAuth2 Resource Server, JWT), Spring Data JPA, Bean Validation, Spring Kafka, Resilience4j, MapStruct, Lombok
 - **APIs & architecture:** REST APIs, microservices, OpenAPI / Swagger, Spring Boot Actuator, OOP (encapsulation, inheritance, polymorphism), SOLID basics, clean architecture habits
 - **Security:** Keycloak (SSO, roles, email verification), Google Sign-In, role-based access control
 - **Databases:** PostgreSQL, MySQL, H2, SQL, Liquibase
-- **Tools & DevOps:** Git, GitHub, GitHub Actions, Unity Editor, Rider / Visual Studio, Maven, Docker (basic), Docker Compose, Testcontainers
+- **Tools & DevOps:** Git, GitHub, GitHub Actions, Maven, Docker (basic), Docker Compose, Testcontainers
 - **Frontend (basic):** React, Redux Toolkit, Next.js, TypeScript / JavaScript, Tailwind CSS
-- **Also used:** C++ (SFML), Python (TensorFlow / Keras)
+- **Game Dev:** Unity 6, URP, C#, Prefabs and prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, post-processing, editor tooling
+- **Also used:** C# / ASP.NET Core MVC, C++ (SFML), Python (TensorFlow / Keras)
 
-## Game Development (Unity 6, URP, C#)
-
-### WonderDoor
-[GitHub](https://github.com/top-secret666/WonderDoor) · Unity 6, URP, C#, ProBuilder, Splines
-- Surreal first-person walk through giant corridors of coloured doors, a circular arc hall and a sunlit meadow room.
-- Prefab / prefab-variant room hierarchy, interactable hinge doors, procedurally generated meadow, layer-limited window sunlight, and post-processing configured from code.
-
-### Backrooms Lab: Level 0
-[GitHub](https://github.com/top-secret666/backrooms) · Unity 6, URP, C#, New Input System
-- Atmospheric first-person slice of Backrooms Level 0 with flickering fluorescent lights and a broken flashlight.
-- Rigidbody FPS controller tuned through ScriptableObjects, an event-based noise system (Observer), per-lamp flicker via `MaterialPropertyBlock`, and editor tools that build the level.
-
-### The Witcher: Moonlit Road
-[GitHub](https://github.com/top-secret666/witcher) · Unity 6, URP, C#, pixel art
-- Dark-fantasy pixel-art walk along a forest road that gradually reveals a moonlit castle.
-- Walk-driven parallax rig, CPU-projected perspective road, a custom URP `ScriptableRendererFeature` for the retro look, and mood presets in ScriptableObjects.
-
-### Witcher 02: Night Ride
-[GitHub](https://github.com/top-secret666/witcher-02) · Unity 6, URP, C#, pixel art
-- First-person night horse ride through fog and roadside pines towards a castle.
-- Layered parallax, a perspective road with steering, walk / canter / gallop gaits with camera motion, and URP post-processing; adapts to any aspect ratio.
-
-## Web Development (.NET)
-
-### MALYAKA: Art Supplies Web Shop
-[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
-- Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
-- MVC architecture and my own database: products, categories, orders, order details and cart items.
-
-## Backend (Java)
+## Backend Projects
 
 ### Aroma Food Delivery Platform
 **Java 17 · Spring Boot 3.5 · Spring Security · Kafka · Keycloak · PostgreSQL · Liquibase · Docker Compose · React**
@@ -67,9 +37,17 @@ Software engineering student at Vitebsk State Technological University. I build 
 - Full-stack platform for managing League of Legends tournaments: REST API with JWT authentication, MySQL schema with seed data, and a Next.js 15 / React 19 interface.
 - Tournament and player pages with search, status filters, statistics and a tournament creation form with a team picker.
 
+## Game Development (Unity 6, URP, C#)
+
+- **[WonderDoor](https://github.com/top-secret666/WonderDoor)** (Unity 6, URP, C#, ProBuilder, Splines). Surreal first-person walk through corridors of coloured doors: prefab / prefab-variant room hierarchy, interactable hinge doors, procedural meadow, post-processing from code.
+- **[Backrooms Lab: Level 0](https://github.com/top-secret666/backrooms)** (Unity 6, URP, C#, New Input System). Atmospheric first-person Backrooms slice: Rigidbody FPS controller tuned through ScriptableObjects, event-based noise system (Observer), editor tools for the level.
+- **[The Witcher: Moonlit Road](https://github.com/top-secret666/witcher)** (Unity 6, URP, C#, pixel art). Dark-fantasy pixel-art walk along a forest road: walk-driven parallax rig, CPU-projected perspective road, custom URP `ScriptableRendererFeature`.
+- **[Witcher 02: Night Ride](https://github.com/top-secret666/witcher-02)** (Unity 6, URP, C#, pixel art). First-person night horse ride: layered parallax, perspective road with steering, walk / canter / gallop gaits with camera motion; adapts to any aspect ratio.
+
 ## Other Projects
 
 - **[The Witcher: Chapter 1](https://github.com/top-secret666/the-witcher)** (Java 17, Swing). Pixel-art horror visual novel on a small custom engine with MVP architecture (View → Presenter → Director → Domain). Windows build with bundled JRE ([v1.1.0](https://github.com/top-secret666/the-witcher/releases)).
+- **[MALYAKA: Art Supplies Web Shop](https://github.com/top-secret666/malyaka-shop)** (C#, ASP.NET Core MVC, Entity Framework Core, SQL Server). Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
 - **[Genomic Data Analysis](https://github.com/top-secret666/Analiz)** (Python, TensorFlow / Keras). **Winner of a scientific and technical conference.** Co-developed a 1D CNN that classifies pathogenic RB1 gene mutations using ClinVar data.
 - **[Fireboy & Watergirl Multiplayer](https://github.com/top-secret666/fireboy-watergirl-multiplayer)** (C++17, SFML, TCP). Coursework: co-op platformer with an authoritative server and a custom network protocol.
 - **[PromptLock Defender](https://github.com/top-secret666/promptlock-defender)** (Python). Conference project: antivirus detecting AI-powered ransomware with seven detection modules (signatures, AST analysis, entropy, ML classifier, process monitoring).
