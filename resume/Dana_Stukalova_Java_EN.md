@@ -1,7 +1,7 @@
 # Dana Stukalova
 
 **Junior Java Backend Developer**
-Open to internships and junior roles · Vitebsk, Belarus · Ready to work in Minsk
+Open to internships and junior roles · Vitebsk, Belarus · Open to relocation: Minsk and other cities
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 CV: [EN](https://top-secret666.github.io/cv/) / [RU](https://top-secret666.github.io/cv/ru.html)
 
@@ -9,7 +9,7 @@ Open to internships and junior roles · Vitebsk, Belarus · Ready to work in Min
 
 ## Summary
 
-Software engineering student at Vitebsk State Technological University focused on Java backend development. I build REST services with Spring Boot 3: microservices, JWT / OAuth2 security with Keycloak, Kafka messaging, PostgreSQL with Liquibase migrations, and Docker Compose environments. I have shipped a full-stack food delivery platform with a live demo, and I also build games: four Unity 6 (URP) projects in C# and a Java game with a public Windows release. Looking for an internship or junior Java backend role in Minsk where I can grow on real tasks within a team.
+Software engineering student at Vitebsk State Technological University focused on Java backend development. I build REST services with Spring Boot 3: microservices, JWT / OAuth2 security with Keycloak, Kafka messaging, PostgreSQL with Liquibase migrations, and Docker Compose environments. I have shipped a full-stack food delivery platform with a live demo, and I also build games: four Unity 6 (URP) projects in C# and a Java game with a public Windows release. Looking for an internship or junior Java backend role in Minsk or another city where I can grow on real tasks within a team.
 
 ## Skills
 
@@ -47,7 +47,7 @@ Software engineering student at Vitebsk State Technological University focused o
 ## Other Projects
 
 - **[The Witcher: Chapter 1](https://github.com/top-secret666/the-witcher)** (Java 17, Swing). Pixel-art horror visual novel on a small custom engine with MVP architecture (View → Presenter → Director → Domain). Windows build with bundled JRE ([v1.1.0](https://github.com/top-secret666/the-witcher/releases)).
-- **[MALYAKA: Art Supplies Web Shop](https://github.com/top-secret666/malyaka-shop)** (C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server). Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form. REST API (Swagger/OpenAPI docs) for products, categories and orders; DTOs and validation, filtering, sorting and pagination; API protection: API key on mutating endpoints and rate limiting (60 req/min).
+- **[MALYAKA: Art Supplies Web Shop](https://github.com/top-secret666/malyaka-shop)** (C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server / SQLite). Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form. REST API (Swagger/OpenAPI docs) for products, categories and orders; DTOs and validation, filtering, sorting and pagination; API protection: API key on mutating endpoints and rate limiting (60 req/min).
 - **[Genomic Data Analysis](https://github.com/top-secret666/Analiz)** (Python, TensorFlow / Keras). **Winner of a scientific and technical conference.** Co-developed a 1D CNN that classifies pathogenic RB1 gene mutations using ClinVar data.
 - **[Fireboy & Watergirl Multiplayer](https://github.com/top-secret666/fireboy-watergirl-multiplayer)** (C++17, SFML, TCP). Coursework: co-op platformer with an authoritative server and a custom network protocol.
 - **[PromptLock Defender](https://github.com/top-secret666/promptlock-defender)** (Python). Conference project: antivirus detecting AI-powered ransomware with seven detection modules (signatures, AST analysis, entropy, ML classifier, process monitoring).
@@ -64,4 +64,4 @@ Faculty of Information Technologies and Robotics · Major: Information Technolog
 
 ## Availability
 
-Full-time: yes · Office or hybrid · Ready to work in Minsk
+Full-time: yes · Office or hybrid · Open to relocation: Minsk and other cities

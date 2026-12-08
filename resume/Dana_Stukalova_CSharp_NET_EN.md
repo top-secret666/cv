@@ -1,7 +1,7 @@
 # Dana Stukalova
 
 **Junior C# .NET Developer**
-Open to internships, pre-diploma practice and junior roles · Vitebsk, Belarus · Ready to work in Minsk
+Open to internships, pre-diploma practice and junior roles · Vitebsk, Belarus · Open to relocation: Minsk and other cities
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 CV: [EN](https://top-secret666.github.io/cv/) / [RU](https://top-secret666.github.io/cv/ru.html)
 
@@ -9,12 +9,12 @@ Open to internships, pre-diploma practice and junior roles · Vitebsk, Belarus �
 
 ## Summary
 
-Software engineering student at Vitebsk State Technological University focused on C# and .NET development. During study practice I built MALYAKA, an art supplies web shop on ASP.NET Core MVC with Entity Framework Core and an MS SQL Server database, and added a REST API on ASP.NET Core Web API (JSON, Swagger). I also write C# in Unity 6 (URP): four portfolio projects published on GitHub with documentation. I know OOP and SOLID basics and care about clean, readable code. Looking for an internship, pre-diploma practice or a junior C# .NET role in Minsk where I can grow as a developer on a team.
+Software engineering student at Vitebsk State Technological University focused on C# and .NET development. During study practice I built MALYAKA, an art supplies web shop on ASP.NET Core MVC with Entity Framework Core and an SQL Server / SQLite database, and added a REST API on ASP.NET Core Web API (JSON, Swagger). I also write C# in Unity 6 (URP): four portfolio projects published on GitHub with documentation. I know OOP and SOLID basics and care about clean, readable code. Looking for an internship, pre-diploma practice or a junior C# .NET role in Minsk or another city where I can grow as a developer on a team.
 
 ## Skills
 
 - **C# / .NET:** C#, .NET, ASP.NET Core MVC, ASP.NET Core Web API (REST API), Entity Framework Core, LINQ, async / await
-- **Databases:** MS SQL Server, SQL
+- **Databases:** MS SQL Server, SQLite, SQL
 - **Core:** OOP (encapsulation, inheritance, polymorphism), SOLID basics, clean architecture habits
 - **Tools:** Git, GitHub, Swagger, Rider / Visual Studio
 - **Game Dev (C# in Unity):** Unity 6, URP, ScriptableObjects, Prefabs and prefab variants, New Input System
@@ -23,10 +23,10 @@ Software engineering student at Vitebsk State Technological University focused o
 ## Web Development (.NET)
 
 ### MALYAKA: Art Supplies Web Shop
-**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server**
+**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server / SQLite**
 [GitHub](https://github.com/top-secret666/malyaka-shop)
 - Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
-- MVC architecture on ASP.NET Core with Entity Framework Core and my own MS SQL Server database: products, categories, orders, order details and cart items.
+- MVC architecture on ASP.NET Core with Entity Framework Core and my own SQL Server / SQLite database: products, categories, orders, order details and cart items.
 - REST API (ASP.NET Core Web API) for products, categories and orders, Swagger/OpenAPI docs; DTOs and validation, filtering, sorting and pagination; API protection: API key on mutating endpoints and rate limiting (60 req/min).
 
 ## C# in Unity (Game Development)
@@ -54,4 +54,4 @@ Faculty of Information Technologies and Robotics · Major: Information Technolog
 
 ## Availability
 
-Full-time: yes · Office or hybrid · Ready to work in Minsk
+Full-time: yes · Office or hybrid · Open to relocation: Minsk and other cities

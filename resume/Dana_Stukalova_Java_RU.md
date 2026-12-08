@@ -1,7 +1,7 @@
 # Стукалова Дана Андреевна
 
 **Junior Java Backend Developer**
-Ищу стажировку или позицию Junior · Витебск, Беларусь · Готова работать в Минске
+Ищу стажировку или позицию Junior · Витебск, Беларусь · Готова к переезду: Минск и другие города
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 Резюме: [RU](https://top-secret666.github.io/cv/ru.html) / [EN](https://top-secret666.github.io/cv/)
 
@@ -9,7 +9,7 @@
 
 ## О себе
 
-Студентка Витебского государственного технологического университета, специальность «Информационные технологии», направление — Java Backend. Разрабатываю REST-сервисы на Spring Boot 3: микросервисы, защита через JWT / OAuth2 и Keycloak, обмен сообщениями через Kafka, PostgreSQL с миграциями Liquibase, окружение на Docker Compose. Довела до рабочего состояния full-stack платформу доставки еды с живым демо. Кроме того, создаю игры: четыре проекта на Unity 6 (URP, C#) и игра на Java с публичным релизом под Windows. Ищу стажировку или Junior Java Backend-позицию в Минске, чтобы расти на реальных задачах в команде.
+Студентка Витебского государственного технологического университета, специальность «Информационные технологии», направление — Java Backend. Разрабатываю REST-сервисы на Spring Boot 3: микросервисы, защита через JWT / OAuth2 и Keycloak, обмен сообщениями через Kafka, PostgreSQL с миграциями Liquibase, окружение на Docker Compose. Довела до рабочего состояния full-stack платформу доставки еды с живым демо. Кроме того, создаю игры: четыре проекта на Unity 6 (URP, C#) и игра на Java с публичным релизом под Windows. Ищу стажировку или Junior Java Backend-позицию в Минске или другом городе, чтобы расти на реальных задачах в команде.
 
 ## Навыки
 
@@ -47,7 +47,7 @@
 ## Другие проекты
 
 - **[The Witcher: Chapter 1](https://github.com/top-secret666/the-witcher)** (Java 17, Swing). Хоррор-визуальная новелла в пиксель-арте на собственном небольшом движке с архитектурой MVP (View → Presenter → Director → Domain). Сборка под Windows со встроенной средой Java ([v1.1.0](https://github.com/top-secret666/the-witcher/releases)).
-- **[MALYAKA: Art Supplies Web Shop](https://github.com/top-secret666/malyaka-shop)** (C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server). Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя. REST API (документация Swagger/OpenAPI) для товаров, категорий и заказов; DTO и валидация, фильтрация, сортировка и пагинация; защита API: API key на изменяющих методах и rate limiting (60 запросов в минуту).
+- **[MALYAKA: Art Supplies Web Shop](https://github.com/top-secret666/malyaka-shop)** (C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server / SQLite). Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя. REST API (документация Swagger/OpenAPI) для товаров, категорий и заказов; DTO и валидация, фильтрация, сортировка и пагинация; защита API: API key на изменяющих методах и rate limiting (60 запросов в минуту).
 - **[Анализ геномных данных](https://github.com/top-secret666/Analiz)** (Python, TensorFlow / Keras). **Победитель научно-технической конференции.** В соавторстве разработала 1D-CNN, которая классифицирует патогенные мутации гена RB1 по данным ClinVar.
 - **[Fireboy & Watergirl Multiplayer](https://github.com/top-secret666/fireboy-watergirl-multiplayer)** (C++17, SFML, TCP). Курсовая работа: кооперативный платформер с авторитетным сервером и собственным сетевым протоколом.
 - **[PromptLock Defender](https://github.com/top-secret666/promptlock-defender)** (Python). Конференционный проект: антивирус против программ-вымогателей на основе ИИ, семь модулей обнаружения (сигнатуры, AST-анализ, энтропия, ML-классификатор, мониторинг процессов).
@@ -64,4 +64,4 @@
 
 ## Готовность к работе
 
-Полная занятость: да · Офис или гибрид · Готова работать в Минске
+Полная занятость: да · Офис или гибрид · Готова к переезду: Минск и другие города

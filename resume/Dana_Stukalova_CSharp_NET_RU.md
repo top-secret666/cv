@@ -1,7 +1,7 @@
 # Стукалова Дана Андреевна
 
 **Junior C# .NET-разработчик**
-Стажировка, преддипломная практика, Junior · Витебск, Беларусь · Готова работать в Минске
+Стажировка, преддипломная практика, Junior · Витебск, Беларусь · Готова к переезду: Минск и другие города
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 📞 [+375 29 271 09 32](tel:+375292710932) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 Резюме: [RU](https://top-secret666.github.io/cv/ru.html) / [EN](https://top-secret666.github.io/cv/)
 
@@ -9,12 +9,12 @@
 
 ## О себе
 
-Студентка Витебского государственного технологического университета, специальность «Информационные технологии», основной фокус — разработка на C# и .NET. На учебной практике разработала MALYAKA — интернет-магазин товаров для художников на ASP.NET Core MVC с Entity Framework Core и базой данных MS SQL Server, а затем добавила REST API на ASP.NET Core Web API (JSON, Swagger). Также пишу на C# в Unity 6 (URP): четыре портфолио-проекта на GitHub с документацией. Знаю ООП и основы SOLID. Ищу стажировку, преддипломную практику или позицию Junior C# .NET-разработчика в Минске, чтобы расти в команде.
+Студентка Витебского государственного технологического университета, специальность «Информационные технологии», основной фокус — разработка на C# и .NET. На учебной практике разработала MALYAKA — интернет-магазин товаров для художников на ASP.NET Core MVC с Entity Framework Core и базой данных SQL Server / SQLite, а затем добавила REST API на ASP.NET Core Web API (JSON, Swagger). Также пишу на C# в Unity 6 (URP): четыре портфолио-проекта на GitHub с документацией. Знаю ООП и основы SOLID. Ищу стажировку, преддипломную практику или позицию Junior C# .NET-разработчика в Минске или другом городе, чтобы расти в команде.
 
 ## Навыки
 
 - **C# / .NET:** C#, .NET, ASP.NET Core MVC, ASP.NET Core Web API (REST API), Entity Framework Core, LINQ, async / await
-- **Базы данных:** MS SQL Server, SQL
+- **Базы данных:** MS SQL Server, SQLite, SQL
 - **Основы:** ООП (инкапсуляция, наследование, полиморфизм), основы SOLID, привычки чистой архитектуры
 - **Инструменты:** Git, GitHub, Swagger, Rider / Visual Studio
 - **Разработка игр (C# в Unity):** Unity 6, URP, ScriptableObjects, Prefabs и prefab variants, New Input System
@@ -23,10 +23,10 @@
 ## Веб-разработка (.NET)
 
 ### MALYAKA: Art Supplies Web Shop
-**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server**
+**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server / SQLite**
 [GitHub](https://github.com/top-secret666/malyaka-shop)
 - Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя.
-- Архитектура MVC на ASP.NET Core, Entity Framework Core и собственная база данных MS SQL Server: товары, категории, заказы, позиции заказа и товары в корзине.
+- Архитектура MVC на ASP.NET Core, Entity Framework Core и собственная база данных SQL Server / SQLite: товары, категории, заказы, позиции заказа и товары в корзине.
 - REST API (ASP.NET Core Web API) для товаров, категорий и заказов, документация Swagger/OpenAPI; DTO и валидация, фильтрация, сортировка и пагинация; защита API: API key на изменяющих методах и rate limiting (60 запросов в минуту).
 
 ## C# в Unity (разработка игр)
@@ -54,4 +54,4 @@
 
 ## Готовность к работе
 
-Полная занятость: да · Офис или гибрид · Готова работать в Минске
+Полная занятость: да · Офис или гибрид · Готова к переезду: Минск и другие города
