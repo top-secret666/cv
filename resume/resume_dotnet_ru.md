@@ -13,7 +13,7 @@
 
 ## Навыки
 
-- **C# / .NET:** C#, ASP.NET Core MVC, MS SQL Server, SQL (PostgreSQL), REST API (личные проекты)
+- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST API (личные проекты)
 - **Основы:** ООП (инкапсуляция, наследование, полиморфизм), основы SOLID, привычки чистой архитектуры
 - **Инструменты:** Git, GitHub, Rider / Visual Studio, Docker (базово)
 - **Unity (практика C#):** Unity 6, URP, C#, Prefabs и prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, постобработка, инструменты редактора, базовая физика и UI
@@ -21,9 +21,8 @@
 
 ## .NET и Backend-проекты
 
-### Art Supplies Web Shop
-C#, ASP.NET Core MVC, MS SQL Server
-<!-- TODO: ссылка на GitHub — Дана сейчас оформляет репозиторий; добавь её сюда и в resume_dotnet_ru_print.html, когда будет готов. -->
+### MALYAKA: Art Supplies Web Shop
+[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
 - Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя.
 - Архитектура MVC и собственная база данных: товары, категории, заказы, позиции заказа и товары в корзине.
 

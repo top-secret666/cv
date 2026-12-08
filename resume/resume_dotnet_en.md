@@ -13,7 +13,7 @@ Software engineering student at Vitebsk State Technological University focused o
 
 ## Skills
 
-- **C# / .NET:** C#, ASP.NET Core MVC, MS SQL Server, SQL (PostgreSQL), REST APIs (personal projects)
+- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST APIs (personal projects)
 - **Core:** OOP (encapsulation, inheritance, polymorphism), SOLID basics, clean architecture habits
 - **Tools:** Git, GitHub, Rider / Visual Studio, Docker (basic)
 - **Unity (C# practice):** Unity 6, URP, C#, Prefabs and prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, post-processing, editor tooling, basic physics and UI
@@ -21,9 +21,8 @@ Software engineering student at Vitebsk State Technological University focused o
 
 ## .NET & Backend Projects
 
-### Art Supplies Web Shop
-C#, ASP.NET Core MVC, MS SQL Server
-<!-- TODO: GitHub link — Dana is creating the repo now; add it here and in resume_dotnet_en_print.html once it exists. -->
+### MALYAKA: Art Supplies Web Shop
+[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
 - Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
 - MVC architecture and my own database: products, categories, orders, order details and cart items.
 
