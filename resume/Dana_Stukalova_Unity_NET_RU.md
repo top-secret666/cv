@@ -14,7 +14,7 @@
 ## Навыки
 
 - **Разработка игр (Unity):** Unity 6, URP, C#, Prefabs и prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, постобработка, инструменты редактора, базовая физика и UI
-- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST API (личные проекты)
+- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST API (ASP.NET Core Web API — MALYAKA; Spring Boot — учебный проект)
 - **Основы:** ООП (инкапсуляция, наследование, полиморфизм), основы SOLID, привычки чистой архитектуры
 - **Инструменты:** Git, GitHub, Unity Editor, Rider / Visual Studio, Docker (базово)
 - **Также работала с:** Java 17+, C++ (SFML), Python (TensorFlow / Keras), Spring Boot (личные проекты), базово TypeScript / JavaScript
@@ -44,9 +44,10 @@
 ## Веб-разработка (.NET)
 
 ### MALYAKA: Art Supplies Web Shop
-[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
+**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server**
+[GitHub](https://github.com/top-secret666/malyaka-shop)
 - Учебная практика, ВГТУ, июль 2024: интернет-магазин товаров для художников — каталог товаров по категориям, корзина и оформление заказа с формой данных покупателя.
-- Архитектура MVC и собственная база данных: товары, категории, заказы, позиции заказа и товары в корзине.
+- Архитектура MVC и собственная база данных: товары, категории, заказы, позиции заказа и товары в корзине. REST API (JSON): товары, категории, заказы; документация Swagger.
 
 ## Другие проекты
 

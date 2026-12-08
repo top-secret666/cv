@@ -10,6 +10,7 @@ Vitebsk, Belarus · Ready to work in Minsk · Open to internships and junior rol
 
 | Resume | English | Русский |
 | --- | --- | --- |
+| **Junior C# .NET Developer** | [PDF](resume/Dana_Stukalova_CSharp_NET_EN.pdf) · [MD](resume/Dana_Stukalova_CSharp_NET_EN.md) | [PDF](resume/Dana_Stukalova_CSharp_NET_RU.pdf) · [MD](resume/Dana_Stukalova_CSharp_NET_RU.md) |
 | **Junior Unity / C# .NET Developer** | [PDF](resume/Dana_Stukalova_Unity_NET_EN.pdf) · [MD](resume/Dana_Stukalova_Unity_NET_EN.md) | [PDF](resume/Dana_Stukalova_Unity_NET_RU.pdf) · [MD](resume/Dana_Stukalova_Unity_NET_RU.md) |
 | **Junior Java Backend Developer** | [PDF](resume/Dana_Stukalova_Java_EN.pdf) · [MD](resume/Dana_Stukalova_Java_EN.md) | [PDF](resume/Dana_Stukalova_Java_RU.pdf) · [MD](resume/Dana_Stukalova_Java_RU.md) |
 | **Full version (all stacks)** | [PDF](resume/Dana_Stukalova_Full_EN.pdf) | [PDF](resume/Dana_Stukalova_Full_RU.pdf) |

@@ -14,7 +14,7 @@ Software engineering student at Vitebsk State Technological University focused o
 ## Skills
 
 - **Game Dev (Unity):** Unity 6, URP, C#, Prefabs and prefab variants, ScriptableObjects, New Input System, ProBuilder, Splines, post-processing, editor tooling, basic physics and UI
-- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST APIs (personal projects)
+- **C# / .NET:** C#, ASP.NET Core MVC, Entity Framework Core, MS SQL Server, SQL (PostgreSQL), REST API (ASP.NET Core Web API — MALYAKA; Spring Boot — study project)
 - **Core:** OOP (encapsulation, inheritance, polymorphism), SOLID basics, clean architecture habits
 - **Tools:** Git, GitHub, Unity Editor, Rider / Visual Studio, Docker (basic)
 - **Also used:** Java 17+, C++ (SFML), Python (TensorFlow / Keras), Spring Boot (personal projects), basic TypeScript / JavaScript
@@ -44,9 +44,10 @@ Software engineering student at Vitebsk State Technological University focused o
 ## Web Development (.NET)
 
 ### MALYAKA: Art Supplies Web Shop
-[GitHub](https://github.com/top-secret666/malyaka-shop) · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server
+**C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server**
+[GitHub](https://github.com/top-secret666/malyaka-shop)
 - Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
-- MVC architecture and my own database: products, categories, orders, order details and cart items.
+- MVC architecture and my own database: products, categories, orders, order details and cart items. REST API (JSON) for products, categories and orders; Swagger docs.
 
 ## Other Projects
 
