@@ -27,7 +27,7 @@ Software engineering student at Vitebsk State Technological University focused o
 [GitHub](https://github.com/top-secret666/malyaka-shop)
 - Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
 - MVC architecture on ASP.NET Core with Entity Framework Core and my own MS SQL Server database: products, categories, orders, order details and cart items.
-- REST API (ASP.NET Core Web API, JSON) for products, categories and orders; Swagger docs.
+- REST API (ASP.NET Core Web API) for products, categories and orders, Swagger/OpenAPI docs; DTOs and validation, filtering, sorting and pagination; API protection: API key on mutating endpoints and rate limiting (60 req/min).
 
 ## C# in Unity (Game Development)
 

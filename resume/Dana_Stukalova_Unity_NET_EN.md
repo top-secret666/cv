@@ -47,7 +47,10 @@ Software engineering student at Vitebsk State Technological University focused o
 **C#, ASP.NET Core MVC, ASP.NET Core Web API (REST), Entity Framework Core, SQL Server**
 [GitHub](https://github.com/top-secret666/malyaka-shop)
 - Study practice, Vitebsk State Technological University, July 2024: a web shop for art supplies with a product catalog by categories, a shopping cart and checkout with a customer details form.
-- MVC architecture and my own database: products, categories, orders, order details and cart items. REST API (JSON) for products, categories and orders; Swagger docs.
+- MVC architecture and my own database: products, categories, orders, order details and cart items.
+- REST API for products, categories and orders, Swagger/OpenAPI docs.
+- DTOs and validation, filtering, sorting and pagination.
+- API protection: API key on mutating endpoints and rate limiting (60 req/min).
 
 ## Other Projects
 
