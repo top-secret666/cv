@@ -2,7 +2,7 @@
 
 **Software Developer — Unity · C#/.NET · Java**
 
-Vitebsk, Belarus · Ready to work in Minsk · Open to internships and junior roles
+Vitebsk, Belarus · Open to relocation: Minsk and other cities · Open to internships and junior roles
 
 📧 [stukalovadana20@gmail.com](mailto:stukalovadana20@gmail.com) · 💻 [github.com/top-secret666](https://github.com/top-secret666) · 🌐 Website: [EN](https://top-secret666.github.io/cv/) · [RU](https://top-secret666.github.io/cv/ru.html)
 
